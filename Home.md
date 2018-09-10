@@ -14,6 +14,8 @@
 * [Modelo Entidad-Relación](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/ModER.pdf)
 ## Tarea 1
 [Enunciado](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Tarea01.pdf)
+## Manuales
+[Instalación DIA en Linux](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Manuales/Manual%20de%20instalaci%C3%B3n%20DIA%20en%20Linux.pdf)
 
 
 
