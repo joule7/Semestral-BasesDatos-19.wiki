@@ -1,0 +1,21 @@
+# Bienvenido al Curso Semestral de Diseño de Bases de Datos
+## Datos del curso 
+* Horario: Viernes 16:00-20:00
+* Duración: 20hrs
+## Temario 
+[Link](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/DBDsemestral2019-1.pdf)
+## Instructores
+* Julio Martínez (Títular) juliocesar.proteco@gmail.com
+* Andrea García (Adjunto) andiee.grr@gmail.com
+* Diego Bernal (Adjunto) diego.proteco@gmail.com
+
+## Diapositivas Clase 1
+* [Introducción](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/IntroBD.pdf)
+* [Modelo Entidad-Relación](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/ModER.pdf)
+## Tarea 1
+[Enunciado](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Tarea01.pdf)
+
+
+
+
+
