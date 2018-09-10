@@ -1,4 +1,4 @@
-# Bienvenido al Curso Semestral de Diseño de Bases de Datos
+# Curso Semestral de Diseño de Bases de Datos
 ## Datos del curso 
 * Horario: Viernes 16:00-20:00
 * Duración: 20hrs
