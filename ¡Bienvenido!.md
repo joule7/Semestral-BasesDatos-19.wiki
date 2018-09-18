@@ -11,9 +11,15 @@
 
 ## Diapositivas Clase 1
 * [Introducción](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/IntroBD.pdf)
-* [Modelo Entidad-Relación](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/ModER.pdf)
+* [Modelo Entidad-Relación]()
 ## Tarea 1
 [Enunciado](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Tarea01.pdf)
+
+## Diapositivas Clase 2
+[Modelo Entidad-Relación II](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/ModeloEntidadRelacionII.pdf)
+## Tarea 2
+[Enunciado](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Tarea02.pdf)
+
 ## Manuales
 * [Instalación DIA en Linux](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Manuales/Manual%20de%20instalaci%C3%B3n%20DIA%20en%20Linux.pdf)
 * [DIA-Windows](http://dia-installer.de/download/index.html)
