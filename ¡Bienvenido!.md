@@ -33,6 +33,9 @@
 * [Instalación DIA en Linux](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/Manuales/Manual%20de%20instalaci%C3%B3n%20DIA%20en%20Linux.pdf)
 * [DIA-Windows](http://dia-installer.de/download/index.html)
 
+## Activar ERwin
+* [Keys](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/passwd.txt)
+
 
 
 
