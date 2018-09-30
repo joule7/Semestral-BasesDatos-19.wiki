@@ -35,6 +35,7 @@
 
 ## Activar ERwin
 * [Keys](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/passwd.txt)
+* [Keys PDF](https://github.com/joule7/Semestral-BasesDatos-19/blob/master/claves_erwin.pdf)
 
 
 
